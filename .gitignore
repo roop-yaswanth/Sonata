@@ -1,0 +1,24 @@
+.DS_Store
+*.app/
+*.zip
+*.dmg
+*.pkg
+*.log
+__pycache__/
+*.pyc
+.session/
+.video-sync
+speaker.json
+.build-*/
+# Release assets and local development files
+/SHA256SUMS.txt
+.env
+.env.*
+.venv/
+*.p12
+*.p8
+*.key
+*.mobileprovision
+*.dSYM/
+DerivedData/
+xcuserdata/
